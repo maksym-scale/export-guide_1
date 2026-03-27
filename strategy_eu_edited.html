@@ -1,0 +1,2156 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="uk" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UKRAINE TO EU: EXPORT SCALE GUIDE</title>
+<link href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+      :root {
+        --primary: #f0a500;
+        --primary-hover: #d48f00;
+        --background: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #c9d1d9;
+        --text-bright: #ffffff;
+        --card-bg: #21262d;
+
+        /* Niche Colors */
+        --color-furniture: #a78bfa;
+        --color-leather: #fb923c;
+        --color-decor: #34d399;
+        --color-metal: #60a5fa;
+        --color-electronics: #f472b6;
+        --color-jewelry: #fbbf24;
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--text);
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: 'Montserrat', sans-serif;
+        color: var(--text-bright);
+        margin-top: 0;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      a:hover {
+        color: var(--primary-hover);
+      }
+
+      /* Sidebar Navigation */
+      .sidebar {
+        width: 270px;
+        background-color: var(--surface);
+        border-right: 1px solid var(--border);
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        z-index: 100;
+        overflow-y: auto;
+      }
+
+      .logo-area {
+        padding: 30px 24px;
+        border-bottom: 1px solid var(--border);
+        text-align: left;
+      }
+
+      .logo-title {
+        color: var(--primary);
+        font-weight: 800;
+        font-size: 1.4rem;
+        letter-spacing: 0.5px;
+        margin-bottom: 6px;
+        display: block;
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      .logo-tagline {
+        font-size: 0.7rem;
+        color: var(--text);
+        opacity: 0.7;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .nav-links {
+        padding: 20px 0;
+        flex-grow: 1;
+      }
+
+      .nav-item {
+        display: flex;
+        align-items: center;
+        padding: 14px 24px;
+        color: var(--text);
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s;
+        border-left: 4px solid transparent;
+        font-size: 0.9rem;
+      }
+
+      .nav-item:hover {
+        background-color: rgba(255, 255, 255, 0.03);
+        color: var(--text-bright);
+      }
+
+      .nav-item.active {
+        background-color: rgba(240, 165, 0, 0.1);
+        color: var(--text-bright);
+        border-left-color: var(--primary);
+      }
+
+      .nav-icon {
+        margin-right: 12px;
+        width: 20px;
+        text-align: center;
+        font-size: 1.1rem;
+      }
+
+      .social-link {
+        padding: 24px;
+        border-top: 1px solid var(--border);
+        text-align: center;
+      }
+
+      .instagram-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        color: white;
+        padding: 10px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: opacity 0.2s;
+      }
+
+      .instagram-btn:hover {
+        opacity: 0.9;
+        color: white;
+        text-decoration: none;
+      }
+
+      /* Main Content */
+      .main-content {
+        margin-left: 270px;
+        padding: 50px 60px;
+        width: calc(100% - 270px);
+        max-width: 1400px;
+      }
+
+      .content-section {
+        display: none;
+        animation: fadeIn 0.4s ease-in-out;
+      }
+
+      .content-section.active {
+        display: block;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Header Styling */
+      .section-header {
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .section-header h2 {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        line-height: 1.2;
+      }
+
+      .section-header p {
+        font-size: 1.1rem;
+        color: var(--text);
+        opacity: 0.8;
+        max-width: 800px;
+      }
+
+      /* Grid & Stats */
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-bottom: 40px;
+      }
+
+      .stat-box {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border);
+        padding: 24px;
+        border-radius: 12px;
+        text-align: left;
+        transition: transform 0.2s;
+      }
+
+      .stat-box:hover {
+        transform: translateY(-3px);
+        border-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .stat-number {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--primary); /* Default, overridden per section */
+        margin-bottom: 8px;
+        display: block;
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      .stat-label {
+        font-size: 0.85rem;
+        color: var(--text);
+        opacity: 0.8;
+        font-weight: 500;
+      }
+
+      /* Cards */
+      .card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 30px;
+        margin-bottom: 30px;
+      }
+
+      .card-title {
+        margin-bottom: 20px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .hero-quote {
+        background: linear-gradient(90deg, rgba(240, 165, 0, 0.1), transparent);
+        border-left: 4px solid var(--primary);
+        padding: 24px;
+        margin-bottom: 40px;
+        border-radius: 0 8px 8px 0;
+        font-style: italic;
+        font-size: 1.1rem;
+        color: var(--text-bright);
+      }
+
+      /* Niche Opportunities Grid */
+      .niche-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+      }
+
+      .niche-card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      .niche-card h4 {
+        margin-bottom: 10px;
+        font-size: 1.1rem;
+        color: var(--text-bright);
+      }
+
+      .niche-card p {
+        font-size: 0.9rem;
+        margin-bottom: 0;
+        opacity: 0.9;
+      }
+
+      /* Regulation Badges */
+      .regulation-item {
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .regulation-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .reg-badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        margin-right: 10px;
+        text-transform: uppercase;
+        vertical-align: middle;
+      }
+
+      .reg-badge.red {
+        background: rgba(218, 54, 51, 0.2);
+        color: #ff7b72;
+        border: 1px solid rgba(218, 54, 51, 0.4);
+      }
+      .reg-badge.orange {
+        background: rgba(240, 165, 0, 0.2);
+        color: #f0a500;
+        border: 1px solid rgba(240, 165, 0, 0.4);
+      }
+      .reg-badge.yellow {
+        background: rgba(210, 153, 34, 0.2);
+        color: #d29922;
+        border: 1px solid rgba(210, 153, 34, 0.4);
+      }
+      .reg-badge.blue {
+        background: rgba(88, 166, 255, 0.2);
+        color: #58a6ff;
+        border: 1px solid rgba(88, 166, 255, 0.4);
+      }
+      .reg-badge.green {
+        background: rgba(35, 134, 54, 0.2);
+        color: #3fb950;
+        border: 1px solid rgba(35, 134, 54, 0.4);
+      }
+
+      /* Roadmap */
+      .roadmap {
+        position: relative;
+        padding-left: 40px;
+        margin: 40px 0;
+      }
+
+      .roadmap::before {
+        content: '';
+        position: absolute;
+        left: 15px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background-color: var(--border);
+      }
+
+      .roadmap-step {
+        position: relative;
+        margin-bottom: 30px;
+      }
+
+      .step-marker {
+        position: absolute;
+        left: -40px;
+        width: 32px;
+        height: 32px;
+        background-color: var(--surface);
+        border: 2px solid var(--text); /* Overridden per section */
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-bright);
+        font-weight: bold;
+        z-index: 2;
+        font-size: 0.9rem;
+      }
+
+      .step-content {
+        background-color: var(--surface);
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+      }
+
+      .step-title {
+        color: var(--text-bright);
+        font-weight: 700;
+        margin-bottom: 6px;
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .step-desc {
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      /* Checklists */
+      .checklist-box {
+        background-color: var(--surface);
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        overflow: hidden;
+      }
+
+      .checklist-item {
+        display: flex;
+        align-items: flex-start;
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+
+      .checklist-item:last-child {
+        border-bottom: none;
+      }
+
+      .checklist-item:hover {
+        background-color: rgba(255, 255, 255, 0.03);
+      }
+
+      .custom-checkbox {
+        min-width: 22px;
+        height: 22px;
+        border: 2px solid var(--text); /* Overridden */
+        border-radius: 4px;
+        margin-right: 15px;
+        margin-top: 2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+      }
+
+      .checklist-item.checked .custom-checkbox {
+        background-color: var(--text); /* Overridden */
+      }
+
+      .checklist-item.checked .custom-checkbox::after {
+        content: '✓';
+        color: #000;
+        font-size: 14px;
+        font-weight: 900;
+      }
+
+      .checklist-item.checked .checklist-text {
+        opacity: 0.6;
+        text-decoration: line-through;
+      }
+
+      .checklist-text {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: var(--text);
+      }
+
+      .progress-bar {
+        height: 4px;
+        background-color: var(--surface);
+        margin-top: 10px;
+        border-radius: 2px;
+        overflow: hidden;
+      }
+
+      .progress-fill {
+        height: 100%;
+        width: 0%;
+        background-color: var(--primary);
+        transition: width 0.3s ease;
+      }
+
+      /* Mistakes Box */
+      .mistakes-box {
+        border: 1px solid #da3633;
+        background-color: rgba(218, 54, 51, 0.05);
+        border-radius: 12px;
+        padding: 30px;
+        margin-top: 30px;
+      }
+
+      .mistakes-title {
+        color: #ff7b72;
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .mistake-item {
+        display: flex;
+        margin-bottom: 15px;
+        font-size: 0.95rem;
+      }
+
+      .mistake-icon {
+        color: #ff7b72;
+        margin-right: 12px;
+        font-weight: bold;
+      }
+
+      /* CTA */
+      .cta-card {
+        padding: 40px;
+        text-align: center;
+        border-radius: 16px;
+        margin-top: 50px;
+        background: linear-gradient(145deg, var(--surface), #1c2128);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .btn-cta {
+        display: inline-block;
+        padding: 14px 32px;
+        border-radius: 6px;
+        font-weight: 700;
+        margin-top: 25px;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 0.2s,
+          opacity 0.2s;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        letter-spacing: 0.5px;
+        color: #000;
+        text-decoration: none;
+      }
+
+      .btn-cta:hover {
+        transform: translateY(-2px);
+        opacity: 0.95;
+        color: #000;
+      }
+
+      /* Comparison Table */
+      .comparison-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 40px;
+      }
+
+      .comparison-col {
+        padding: 30px;
+      }
+
+      .comparison-col.left {
+        background-color: var(--surface);
+        border-right: 1px solid var(--border);
+      }
+
+      .comparison-col.right {
+        background-color: rgba(240, 165, 0, 0.05);
+      }
+
+      .comparison-header {
+        font-weight: 700;
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+        text-align: center;
+        color: var(--text-bright);
+      }
+
+      .comparison-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+        font-size: 0.9rem;
+      }
+
+      .comparison-icon {
+        margin-right: 10px;
+        font-size: 1.1rem;
+      }
+
+      /* Responsive */
+      .hamburger {
+        display: none;
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 200;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 900px) {
+        .sidebar {
+          transform: translateX(-100%);
+          transition: transform 0.3s;
+        }
+
+        .sidebar.open {
+          transform: translateX(0);
+        }
+
+        .main-content {
+          margin-left: 0;
+          width: 100%;
+          padding: 30px 20px;
+        }
+
+        .hamburger {
+          display: block;
+        }
+
+        .stats-grid,
+        .niche-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .comparison-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    
+
+      .quick-selector {
+        background: linear-gradient(145deg, rgba(240,165,0,0.10), rgba(255,255,255,0.03));
+        border: 1px solid rgba(240,165,0,0.25);
+        border-radius: 18px;
+        padding: 26px;
+        margin: 0 0 30px 0;
+      }
+
+      .quick-selector-label {
+        font-size: 1.05rem;
+        color: var(--text-bright);
+        font-weight: 700;
+        margin-bottom: 16px;
+        display: block;
+      }
+
+      .quick-selector-subtitle {
+        opacity: 0.78;
+        margin: 0 0 18px 0;
+        font-size: 0.95rem;
+      }
+
+      .quick-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 12px;
+      }
+
+      .quick-pill {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: rgba(255,255,255,0.04);
+        border: 1px solid var(--border);
+        color: var(--text-bright);
+        border-radius: 12px;
+        padding: 14px 16px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+        cursor: pointer;
+      }
+
+      .quick-pill:hover {
+        transform: translateY(-2px);
+        border-color: var(--primary);
+        background: rgba(240,165,0,0.12);
+        color: var(--text-bright);
+      }
+
+      .insight-card {
+        background: linear-gradient(145deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        margin: 0 0 34px 0;
+      }
+
+      .insight-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .expertise-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+        margin: 24px 0 40px;
+      }
+
+      .expertise-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px;
+      }
+
+      .expertise-card h4 {
+        margin-bottom: 10px;
+      }
+
+      .dual-cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 20px;
+      }
+
+      .dual-cta .btn-cta,
+      .dual-cta .telegram-btn {
+        flex: 1 1 220px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+      }
+
+      .telegram-btn {
+        background: linear-gradient(135deg, #2AABEE, #1f8bff);
+        color: #fff;
+        padding: 12px 22px;
+        border-radius: 8px;
+        font-weight: 700;
+        border: 1px solid rgba(255,255,255,0.08);
+        text-decoration: none;
+      }
+
+      .telegram-btn:hover {
+        color: #fff;
+        opacity: 0.94;
+      }
+
+      .soft-note {
+        font-size: 0.92rem;
+        opacity: 0.78;
+      }
+
+      @media (max-width: 900px) {
+        .main-content {
+          margin-left: 0;
+          width: 100%;
+          padding: 28px 18px 50px;
+        }
+
+        .sidebar {
+          transform: translateX(-100%);
+          transition: transform 0.25s ease;
+        }
+
+        .sidebar.open {
+          transform: translateX(0);
+        }
+
+        .section-header h2 {
+          font-size: 1.8rem;
+        }
+
+        .quick-grid,
+        .expertise-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+</style>
+</head>
+<body style="">
+<!-- Mobile Toggle -->
+<div class="hamburger" onclick="toggleSidebar()">☰</div>
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+<div class="logo-area">
+<span class="logo-title">MAKSYM SCALE</span>
+<span class="logo-tagline">Export Growth Partner</span>
+</div>
+<div class="nav-links">
+<div class="nav-item active" data-section="overview" onclick="showSection('overview', this)">
+<span class="nav-icon">🌍</span> Огляд ринку ЄС
+        </div>
+<div class="nav-item" data-section="furniture" onclick="showSection('furniture', this)"><span class="nav-icon">🪑</span> Меблі</div>
+<div class="nav-item" data-section="leather" onclick="showSection('leather', this)">
+<span class="nav-icon">👜</span> Шкіряні вироби
+        </div>
+<div class="nav-item" data-section="decor" onclick="showSection('decor', this)"><span class="nav-icon">🏺</span> Декор</div>
+<div class="nav-item" data-section="metal" onclick="showSection('metal', this)">
+<span class="nav-icon">⚙️</span> Металеві вироби
+        </div>
+<div class="nav-item" data-section="electronics" onclick="showSection('electronics', this)">
+<span class="nav-icon">📱</span> Електроніка
+        </div>
+<div class="nav-item" data-section="jewelry" onclick="showSection('jewelry', this)">
+<span class="nav-icon">💎</span> Ювелірні прикраси
+        </div>
+<div class="nav-item" data-section="help" onclick="showSection('help', this)" style="border-top: 1px solid var(--border); margin-top: 10px">
+<span class="nav-icon">🚀</span> Як я допомагаю
+        </div>
+</div>
+<div class="social-link">
+<div class="dual-cta" style="margin-top: 0;">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Telegram</a>
+<a class="instagram-btn" href="https://instagram.com/maksym.scale" target="_blank">📸 Instagram</a>
+</div>
+</div>
+</nav>
+<!-- MAIN CONTENT -->
+<main class="main-content">
+<!-- SECTION 0: OVERVIEW -->
+<section class="content-section active" id="overview">
+<div class="section-header">
+<h2>Чому Україна → ЄС: Найкращий час для масштабування</h2>
+<p>Стратегічний гайд для українських виробників від Export Growth Partner Максима Scale</p>
+</div>
+<div class="quick-selector">
+<span class="quick-selector-label">Я виробник:</span>
+<p class="quick-selector-subtitle">Оберіть свою нішу одразу після заголовка — і перейдіть прямо до блоку, який стосується саме вашого виробництва.</p>
+<div class="quick-grid">
+<div class="quick-pill" onclick="showSection('furniture')">🪑 Меблі</div>
+<div class="quick-pill" onclick="showSection('leather')">👜 Шкіряні вироби</div>
+<div class="quick-pill" onclick="showSection('decor')">🏺 Декор та аксесуари</div>
+<div class="quick-pill" onclick="showSection('metal')">⚙️ Металеві вироби</div>
+<div class="quick-pill" onclick="showSection('electronics')">📱 Електроніка / Tech</div>
+<div class="quick-pill" onclick="showSection('jewelry')">💎 Ювелірні прикраси</div>
+</div>
+</div>
+
+<div class="hero-quote">
+          "Ринок США у 50 разів більший за український. Ринок ЄС — у 10 разів. Ті самі зусилля = в 10x більший
+          результат." — Maksym Scale
+        </div>
+<div class="stats-grid">
+<div class="stat-box">
+<span class="stat-number">€15.8 трлн</span>
+<span class="stat-label">Обсяг ринку ЄС (ВВП 2024)</span>
+</div>
+<div class="stat-box">
+<span class="stat-number">450 млн</span>
+<span class="stat-label">Платоспроможних споживачів</span>
+</div>
+<div class="stat-box">
+<span class="stat-number">0%</span>
+<span class="stat-label">Мита для більшості товарів (DCFTA)</span>
+</div>
+<div class="stat-box">
+<span class="stat-number">5-9 тис</span>
+<span class="stat-label">Підприємств готових до експорту</span>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title">🇪🇺 DCFTA — Ваш золотий квиток</h3>
+<p>
+            З 2016 року діє Поглиблена та всеохоплююча зона вільної торгівлі (DCFTA). Це означає нульові мита на
+            більшість українських товарів. Priority Action Plan 2025-2026 прискорює інтеграцію в Єдиний ринок. Україна
+            приєдналася до Single Market Programme в 2023 році, що відкриває доступ до інструментів підтримки бізнесу
+            Enterprise Europe Network.
+          </p>
+</div>
+<div class="niche-grid">
+<div class="niche-card">
+<h4>1. DCFTA = Нульові мита</h4>
+<p>Ваш товар потрапляє в ЄС без мита, що робить його конкурентним за ціною.</p>
+</div>
+<div class="niche-card">
+<h4>2. Валютний Cashflow</h4>
+<p>Дохід в Євро — це найкращий хедж проти інфляції та економічних ризиків під час війни.</p>
+</div>
+<div class="niche-card">
+<h4>3. Масштаб Ринку</h4>
+<p>ЄС — це 27 країн без кордонів. Один раз зайшли — торгуєте з усіма.</p>
+</div>
+<div class="niche-card">
+<h4>4. Тренд "Made in Ukraine"</h4>
+<p>Європейці шукають альтернативу Китаю. Artisan, sustainable, handmade з України — в тренді.</p>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--primary)">
+<h3 class="card-title">⚖️ 5 Ключових регуляцій ЄС — Must Know</h3>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">GPSR</span>
+<strong>General Product Safety Regulation (з 13.12.2024):</strong> Застосовується до ВСІХ споживчих
+              товарів. Обов'язкова «Відповідальна особа» (Responsible Person) в ЄС. Навіть для онлайн-продажів! Штрафи
+              до €30,000+.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge orange">REACH</span> <strong>Regulation on Chemicals:</strong> Обмеження хімічних
+              речовин. Особливо важливо для ювелірки (нікель, кадмій), шкіри (хром VI), металу. 1 з 4 імпортних виробів
+              НЕ відповідає.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge yellow">PPWR</span> <strong>Packaging Waste Regulation (EU 2025/40):</strong> З
+              12.08.2026 вся упаковка має бути recyclable. Extended Producer Responsibility (EPR) — ви платите за
+              утилізацію упаковки.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge blue">CE</span> <strong>CE Marking:</strong> Обов'язкове для електроніки, іграшок,
+              обладнання. Паспорт безпеки вашого товару.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge green">EUDR</span> <strong>Deforestation Regulation:</strong> Критично для деревини
+              та меблів. Доведіть, що сировина не з вирубаних лісів (геокоординати).
+            </p>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title">✅ Базовий чекліст: Перед виходом на ринок ЄС</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Визначити HS-код (митний код) товару на customs.ec.europa.eu</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Перевірити тарифну ставку через Access2Markets</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Призначити EU Responsible Person або Authorized Representative</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Підготувати технічну документацію (Technical File) для товару</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Адаптувати упаковку та маркування (мова країни, склад)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Провести conformity assessment (самодекларування або лабораторія)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Зареєструватися в EPR системі країни продажу (упаковка)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Відкрити рахунок в EUR (IBAN)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Знайти митного брокера з досвідом Україна-ЄС</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Обрати 3PL логістичного партнера в ЄС</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Протестувати pilot market (Польща/Чехія)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--primary)"></div>
+<div class="checklist-text">Зареєструватися для VAT OSS якщо B2C продажі &gt; €10,000</div>
+</div>
+</div>
+</div>
+<div class="mistakes-box">
+<div class="mistakes-title">⚠️ Топ-5 дорогих помилок</div>
+<div class="mistake-item">
+<span class="mistake-icon">✕</span>
+<span>Вихід без адаптації продукту під EU стандарти та смаки</span>
+</div>
+<div class="mistake-item">
+<span class="mistake-icon">✕</span>
+<span>Недооцінка GPSR — штрафи до €30 000+ за відсутність Responsible Person</span>
+</div>
+<div class="mistake-item">
+<span class="mistake-icon">✕</span>
+<span>Ігнорування REACH — затримка партії на митниці через хімічний аналіз</span>
+</div>
+<div class="mistake-item">
+<span class="mistake-icon">✕</span>
+<span>Неправильне ціноутворення (забули врахувати логістику, VAT, повернення)</span>
+</div>
+<div class="mistake-item">
+<span class="mistake-icon">✕</span>
+<span>Спроба охопити весь ЄС одразу замість фокусу на 1-2 країнах</span>
+</div>
+</div>
+</section>
+<!-- SECTION 1: FURNITURE -->
+<section class="content-section" id="furniture">
+<div class="section-header">
+<h2 style="color: var(--color-furniture)">🪑 Меблі — Ринок €165 млрд</h2>
+<p>
+            Україна має унікальне конкурентне вікно. Після IKEA немає нічого цікавого у €50-300 ціновому сегменті.
+            Ukrainian handmade займає цю порожнечу.
+          </p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-furniture)">
+<span class="stat-number" style="color: var(--color-furniture)">€165 млрд</span>
+<span class="stat-label">Роздрібний ринок меблів ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-furniture)">
+<span class="stat-number" style="color: var(--color-furniture)">50%+</span>
+<span class="stat-label">Частка Китаю в імпорті</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-furniture)">
+<span class="stat-number" style="color: var(--color-furniture)">2 з 3</span>
+<span class="stat-label">Преміум меблів світу — з ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-furniture)">
+<span class="stat-number" style="color: var(--color-furniture)">#1</span>
+<span class="stat-label">Польща як pilot market</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-furniture)">
+<h3 class="card-title" style="color: var(--color-furniture)">💡 Як меблярі реально роблять результат у ЄС</h3>
+<p>У меблях перемагає не найдешевший виробник, а той, хто чітко розуміє свій формат продажу: private label для мереж, серійне виробництво під маркетплейси, контрактні проєкти для HoReCa або кастомні рішення для дизайнерів та девелоперів. У цій ніші результат дає не просто каталог, а сильна комерційна упаковка: матеріали, стабільність виробництва, терміни, контроль якості, фото, технічні карти та зрозуміла логістика.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>Private Label</h4><p>Заходить для фабрик, які можуть стабільно повторювати моделі, працювати з MOQ та тримати однакову якість партії.</p></div>
+<div class="expertise-card"><h4>Design + HoReCa</h4><p>Готелі, ресторани, апарт-комплекси та інтер'єрні студії шукають не просто меблі, а надійного виробника, який мислить проєктом.</p></div>
+<div class="expertise-card"><h4>Преміум artisan</h4><p>Для масиву, ручної роботи та авторських колекцій сильніше продає історія бренду, походження матеріалу і візуальна подача.</p></div>
+</div>
+</div>
+
+<div class="card">
+<h3 class="card-title" style="color: var(--color-furniture)">🎯 Топ-ніші для України</h3>
+<div class="niche-grid">
+<div class="niche-card">
+<h4>Solid Wood Handmade</h4>
+<p>Столи, стільці, стелажі з масиву. Mid-premium €300-2000. Канали: Etsy + Shopify.</p>
+</div>
+<div class="niche-card">
+<h4>Custom / Bespoke</h4>
+<p>Замовні вироби з довгим LTV. B2B продажі дизайнерам інтер'єрів та архітекторам.</p>
+</div>
+<div class="niche-card">
+<h4>Дитячі еко-меблі</h4>
+<p>Eco + Safety + Handmade = Premium Positioning. Високий попит у DACH країнах (Німеччина, Австрія).</p>
+</div>
+<div class="niche-card">
+<h4>Outdoor Furniture</h4>
+<p>Садові меблі з акації, тику. Сезонний, але високомаржинальний бізнес.</p>
+</div>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--color-furniture)">
+<h3 class="card-title" style="color: var(--color-furniture)">🔴 Ключові Регуляторні Вимоги</h3>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">EUDR</span> <strong>Deforestation Regulation (2023/1115):</strong> КРИТИЧНО.
+              Набуває повної сили в кінці 2025. ОБОВ'ЯЗКОВО: геокоординати місця заготівлі деревини, декларація due
+              diligence. Без цього — повна заборона ввозу.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge blue">EN 12520</span> <strong>Safety Standards:</strong> Стандарти міцності та
+              безпеки побутових меблів. Рекомендовано пройти тести в лабораторії.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge orange">REACH</span> <strong>Chemicals:</strong> Формальдегід у ДСП/фанері (клас E1
+              або нижче), перевірка лаків та фарб на важкі метали та VOC.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge yellow">GPSR</span> <strong>Safety:</strong> Технічна документація, наявність EU
+              Responsible Person, лейбл з контактами на виробі.
+            </p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-furniture)">🗺️ 5-Кроковий Roadmap Мебляра</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-furniture); color: var(--color-furniture)">1</div>
+<div class="step-content">
+<div class="step-title">АУДИТ ГОТОВНОСТІ (Тижні 1-4)</div>
+<div class="step-desc">
+                Визначити HS-код (9401-9403). Перевірити ланцюг постачання деревини на відповідність EUDR. Аналіз
+                матеріалів на REACH (лаки, клеї).
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-furniture); color: var(--color-furniture)">2</div>
+<div class="step-content">
+<div class="step-title">ПОЗИЦІОНУВАННЯ (Місяць 2)</div>
+<div class="step-desc">
+                Вибір 1-2 цільових країн (Польща + Австрія). Ціновий аналіз. Унікальне позиціонування (Handcrafted
+                Ukrainian Oak vs Mass Market). Brand Story.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-furniture); color: var(--color-furniture)">3</div>
+<div class="step-content">
+<div class="step-title">КАНАЛИ ПРОДАЖУ (Місяць 3)</div>
+<div class="step-desc">
+                Shopify store (локалізований). Etsy shop з SEO. Реєстрація на Wayfair/Otto.de. B2B пітчинг дизайн-бюро.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-furniture); color: var(--color-furniture)">4</div>
+<div class="step-content">
+<div class="step-title">ЛОГІСТИКА + ДОКУМЕНТИ (Місяць 4)</div>
+<div class="step-desc">
+                Призначення EU Authorized Representative. Митне оформлення (сертифікат EUR.1). Страхування вантажу.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-furniture); color: var(--color-furniture)">5</div>
+<div class="step-content">
+<div class="step-title">МАСШТАБУВАННЯ (Місяці 5+)</div>
+<div class="step-desc">
+                Meta Ads таргет EU (ROAS 3+). Участь у Imm Cologne / Salone del Mobile. Wholesale партнери.
+              </div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-furniture)">✅ Чекліст Мебляра</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Зібрати координати лісосік для EUDR</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Перевірити клас емісії формальдегіду (E1)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Підготувати інструкції збірки мовою країни</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Розробити міцну e-commerce упаковку (drop test)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Отримати сертифікат походження EUR.1</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Призначити Responsible Person в ЄС</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Налаштувати прийом платежів в EUR</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Зробити професійні фото (white background + lifestyle)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Перекласти лістинги/сайт мовою ринку</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-furniture)"></div>
+<div class="checklist-text">Розрахувати повну юніт-економіку з поверненнями</div>
+</div>
+</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-furniture)">
+<h3 style="color: var(--color-furniture)">Готові вивести меблі на ринок ЄС?</h3>
+<p>Розберемо вашу модель продажу, compliance, упаковку продукту та перший реалістичний сценарій виходу — без хаосу і зайвих витрат.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-furniture); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 2: LEATHER -->
+<section class="content-section" id="leather">
+<div class="section-header">
+<h2 style="color: var(--color-leather)">👜 Шкіряні Вироби — Преміум Ніша</h2>
+<p>Європейці платять €200-2000+ за якісні шкіряні вироби. Handmade Ukrainian leather = competitive edge.</p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-leather)">
+<span class="stat-number" style="color: var(--color-leather)">€18 млрд+</span>
+<span class="stat-label">Ринок шкіргалантереї ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-leather)">
+<span class="stat-number" style="color: var(--color-leather)">3-5x</span>
+<span class="stat-label">Маржинальність у преміум</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-leather)">
+<span class="stat-number" style="color: var(--color-leather)">#1</span>
+<span class="stat-label">Німеччина — топ ринок</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-leather)">
+<span class="stat-number" style="color: var(--color-leather)">TOP</span>
+<span class="stat-label">Категорія на Etsy EU</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-leather)">
+<h3 class="card-title" style="color: var(--color-leather)">💡 Де шкіряний бренд заробляє найбільше</h3>
+<p>У шкіряних виробах ЄС платить за три речі: відчуття якості в руках, чисту айдентику бренду і довіру до матеріалів. Найсильніше ростуть бренди, які не намагаються бути «ще одним магазином сумок», а заходять через зрозумілий сегмент: travel, business essentials, handcrafted gifts, fashion basics або premium custom. Тут критично важливі фурнітура, пакування, story та after-sales experience.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>D2C Premium</h4><p>Сайт + Instagram + сильний контент. Працює для брендів з впізнаваною стилістикою та якісною фотосесією.</p></div>
+<div class="expertise-card"><h4>Corporate Gifts</h4><p>Щоденники, кейси, чохли, travel-набори. Добрий канал для виробників з кастомізацією та стабільним пошивом.</p></div>
+<div class="expertise-card"><h4>Small Batch Wholesale</h4><p>Бутики і concept stores люблять невеликі колекції з історією та хорошою маржою для рітейлу.</p></div>
+</div>
+</div>
+
+<div class="card">
+<h3 class="card-title" style="color: var(--color-leather)">🎯 Де Ukrainian Leather Виграє</h3>
+<div class="niche-grid">
+<div class="niche-card">
+<h4>Artisan Bags</h4>
+<p>Жіночі сумки, рюкзаки, портфелі. Story + Craft = Premium. Ціна €80-500.</p>
+</div>
+<div class="niche-card">
+<h4>Custom Goods</h4>
+<p>Ремені, гаманці з монограмами. Персоналізація — це ключ до Etsy успіху.</p>
+</div>
+<div class="niche-card">
+<h4>Accessories</h4>
+<p>Ключниці, обкладинки, органайзери. Масовий продукт, швидкий обіг, низький поріг входу.</p>
+</div>
+<div class="niche-card">
+<h4>B2B for Boutiques</h4>
+<p>Виробництво фірмових колекцій для європейських бутіків. Оптовий прайс.</p>
+</div>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--color-leather)">
+<h3 class="card-title" style="color: var(--color-leather)">🔴 Ключові Вимоги (REACH Critical)</h3>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">REACH</span> <strong>Азобарвники (Azo Dyes):</strong> Заборонені барвники у
+              виробах з прямим контактом. Тест EN 14362 в акредитованій лабораторії обов'язковий!
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">REACH</span> <strong>Хром VI (Chrome VI):</strong> Концентрація &lt; 3 мг/кг.
+              Використовуйте chrome-free tanning або перевірених постачальників шкіри.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">REACH</span> <strong>DMF (Dimethylfumarate):</strong> Заборонений
+              анти-пліснявий агент. Часто зустрічається в дешевій азійській шкірі.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge yellow">CITES</span> <strong>Exotic Leather:</strong> Шкіра екзотичних тварин
+              потребує спеціального дозволу CITES. Без нього — конфіскація.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge blue">Labeling</span> <strong>Textile Regulation:</strong> Якщо виріб містить
+              текстиль — маркування складу обов'язкове.
+            </p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-leather)">🗺️ 5-Кроковий Roadmap Шкіряника</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-leather); color: var(--color-leather)">1</div>
+<div class="step-content">
+<div class="step-title">ЛАБОРАТОРНІ ТЕСТИ (Тижні 2-4)</div>
+<div class="step-desc">
+                Знайти лабораторію (SGS, Bureau Veritas). Тест на Azo dyes, Chrome VI, DMF, нікель у фурнітурі. Отримати
+                сертифікат аналізу.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-leather); color: var(--color-leather)">2</div>
+<div class="step-content">
+<div class="step-title">БРЕНД ТА СТОРІТЕЛІНГ</div>
+<div class="step-desc">
+                "Ukrainian Artisan Leather" як категорія. Хто ви? Як робите? Чому шкіра краще замінника? Фотографія —
+                ваша головна інвестиція.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-leather); color: var(--color-leather)">3</div>
+<div class="step-content">
+<div class="step-title">DIGITAL КАНАЛИ</div>
+<div class="step-desc">
+                Etsy shop з правильними тегами. Shopify з локалізацією EN/DE. Pinterest та Instagram для візуального
+                трафіку.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-leather); color: var(--color-leather)">4</div>
+<div class="step-content">
+<div class="step-title">ЦІНОВА СТРАТЕГІЯ</div>
+<div class="step-desc">
+                Не конкуруйте ціною. Premium positioning: "Less, but better". Розрахунок unit economics з урахуванням
+                повернень (15-20% в fashion).
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-leather); color: var(--color-leather)">5</div>
+<div class="step-content">
+<div class="step-title">МАСШТАБУВАННЯ</div>
+<div class="step-desc">
+                B2B Wholesale для бутіків Австрії, Польщі. Trade shows: ILM Offenbach, Pitti Uomo. Інфлюенс-маркетинг.
+              </div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-leather)">✅ Чекліст Шкіряника</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Провести хімічний аналіз шкіри (Chrome VI, Azo)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Перевірити фурнітуру на нікель (Nickel release)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Створити лейбли зі складом матеріалів</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Призначити Responsible Person в ЄС</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Розробити преміум упаковку (Unboxing experience)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Відзняти професійний контент (Lifestyle)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Відкрити Etsy магазин та налаштувати Payments</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Підготувати документи походження для митниці</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Визначити політику повернень (Returns Policy)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-leather)"></div>
+<div class="checklist-text">Налаштувати логістику (консолідація або пряма)</div>
+</div>
+</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-leather)">
+<h3 style="color: var(--color-leather)">Масштабуємо шкіряний бренд?</h3>
+<p>Покажу, як посилити позиціонування, уникнути REACH-ризиків і вибудувати продажі так, щоб бренд виглядав впевнено для покупця з ЄС.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-leather); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 3: DECOR -->
+<section class="content-section" id="decor">
+<div class="section-header">
+<h2 style="color: var(--color-decor)">🏺 Декор та Аксесуари — €150+ млрд</h2>
+<p>Etsy alone — 90 млн покупців. Ukrainian ceramics, textiles, scented candles = top search terms.</p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-decor)">
+<span class="stat-number" style="color: var(--color-decor)">€150 млрд</span>
+<span class="stat-label">Ринок Home Decor ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-decor)">
+<span class="stat-number" style="color: var(--color-decor)">90 млн</span>
+<span class="stat-label">Покупців на Etsy</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-decor)">
+<span class="stat-number" style="color: var(--color-decor)">#1</span>
+<span class="stat-label">Німеччина — топ ринок</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-decor)">
+<span class="stat-number" style="color: var(--color-decor)">TREND</span>
+<span class="stat-label">#MadeInUkraine</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-decor)">
+<h3 class="card-title" style="color: var(--color-decor)">💡 Як декор масштабується без хаосу</h3>
+<p>У декорі результат майже завжди робиться на поєднанні емоції та системи. Емоцію створює стиль продукту, подача і відчуття унікальності. Систему — сезонні колекції, повторюваність SKU, швидка упаковка, адекватна логістика і готовність працювати з подарунковим та lifestyle сегментом. Для цієї ніші сильна візуальна подача часто продає не менше, ніж сам товар.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>Gift &amp; Seasonal</h4><p>Колекції до Christmas, Easter, wedding season або autumn decor дають короткі, але дуже сильні хвилі попиту.</p></div>
+<div class="expertise-card"><h4>Interior Designers</h4><p>Дизайнери шукають не масмаркет, а предмети з характером, які можна інтегрувати в приватні та комерційні проєкти.</p></div>
+<div class="expertise-card"><h4>Marketplaces + D2C</h4><p>Для малого та середнього виробника це найпростіший спосіб протестувати попит і знайти топові SKU.</p></div>
+</div>
+</div>
+
+<div class="card">
+<h3 class="card-title" style="color: var(--color-decor)">🎯 Ніші з високим потенціалом</h3>
+<div class="niche-grid">
+<div class="niche-card">
+<h4>Кераміка та Порцеляна</h4>
+<p>Ручна робота, унікальний дизайн. Топ ніша на Etsy EU. Чек €20-200.</p>
+</div>
+<div class="niche-card">
+<h4>Текстиль для дому</h4>
+<p>Лляні рушники, пледи, декоративні подушки. Висока повторна покупка.</p>
+</div>
+<div class="niche-card">
+<h4>Свічки та Аромати</h4>
+<p>Масовий продукт, швидкий обіг. Популярні соєві свічки та дифузори.</p>
+</div>
+<div class="niche-card">
+<h4>Декоративні елементи</h4>
+<p>Металевий декор, постери, дерев'яні мапи. Персоналізація працює відмінно.</p>
+</div>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--color-decor)">
+<h3 class="card-title" style="color: var(--color-decor)">🔴 Вимоги ЄС (GPSR Critical)</h3>
+<div class="regulation-item">
+<p>
+<span class="reg-badge red">GPSR</span> <strong>Safety (з 13.12.2024):</strong> КРИТИЧНО. Навіть для вази
+              чи килимка потрібна Responsible Person в ЄС, технічний файл та правильне маркування.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge orange">CLP</span> <strong>Свічки та Хімія:</strong> Маркування алергенів,
+              піктограми безпеки (GHS), UFI код для сумішей. Відповідність IFRA для ароматів.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge blue">Labeling</span> <strong>Textile:</strong> Для виробів з &gt;80% текстилю — склад
+              волокон, країна виробництва мовою ринку.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge yellow">REACH</span> <strong>Heavy Metals:</strong> Фарби та покриття (свинець,
+              кадмій) — особливо для посуду та речей, яких торкаються.
+            </p>
+</div>
+<div class="regulation-item">
+<p>
+<span class="reg-badge green">VAT OSS</span> <strong>Taxation:</strong> Реєстрація на One-Stop Shop для
+              сплати ПДВ при продажах B2C &gt; €10,000 в ЄС.
+            </p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-decor)">🗺️ 5-Кроковий Roadmap Декору</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-decor); color: var(--color-decor)">1</div>
+<div class="step-content">
+<div class="step-title">НІША + ДОСЛІДЖЕННЯ</div>
+<div class="step-desc">
+                Аналіз Etsy trends (eRank, Marmalead). Вибір 3-5 категорій. Перевірка конкурентів та цін.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-decor); color: var(--color-decor)">2</div>
+<div class="step-content">
+<div class="step-title">COMPLIANCE ОСНОВИ</div>
+<div class="step-desc">
+                Призначення EU Responsible Person. Підготовка CLP маркування для свічок. Технічний файл GPSR.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-decor); color: var(--color-decor)">3</div>
+<div class="step-content">
+<div class="step-title">SHOPIFY + ETSY</div>
+<div class="step-desc">
+                Відкрити Etsy магазин з SEO-оптимізацією. Запустити Shopify для власного трафіку та брендингу.
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-decor); color: var(--color-decor)">4</div>
+<div class="step-content">
+<div class="step-title">МАРКЕТИНГ + PINTEREST</div>
+<div class="step-desc">
+                Pinterest boards — критично для декору! Instagram Reels з естетикою. UGC від клієнтів (unboxing).
+              </div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-decor); color: var(--color-decor)">5</div>
+<div class="step-content">
+<div class="step-title">МАСШТАБУВАННЯ</div>
+<div class="step-desc">
+                Корпоративні замовлення. Співпраця з interior studios. Wholesale для європейських concept stores.
+              </div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-decor)">✅ Чекліст Декору</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Призначити Responsible Person (GPSR вимога)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Підготувати лейбли безпеки (Warnings) мовою країни</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Для свічок: перевірити UFI код та CLP маркування</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Перевірити фарби на вміст свинцю</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Розробити упаковку, що витримує падіння (Drop test)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Зареєструвати VAT OSS (якщо план &gt; €10k)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Відкрити Pinterest бізнес-аккаунт</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Зробити якісні фото в інтер'єрі</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Вивчити правила EPR для упаковки (Lucid Germany)</div>
+</div>
+<div class="checklist-item" onclick="toggleCheck(this)">
+<div class="custom-checkbox" style="border-color: var(--color-decor)"></div>
+<div class="checklist-text">Оптимізувати Etsy лістинги під SEO</div>
+</div>
+</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-decor)">
+<h3 style="color: var(--color-decor)">Запустимо продажі декору?</h3>
+<p>Обговоримо, які колекції, канали та формати упаковки дадуть найкращий старт саме для вашого продукту.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-decor); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 4: METAL -->
+<section class="content-section" id="metal">
+<div class="section-header">
+<h2 style="color: var(--color-metal)">⚙️ Металеві Вироби — Від Арт до Industrial</h2>
+<p>Металообробка — традиційна сила України. Від арт-продукту до custom machined parts та конструкцій.</p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-metal)">
+<span class="stat-number" style="color: var(--color-metal)">€200 млрд+</span>
+<span class="stat-label">Ринок металовиробів ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-metal)">
+<span class="stat-number" style="color: var(--color-metal)">0%</span>
+<span class="stat-label">Мита на готові вироби</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-metal)">
+<span class="stat-number" style="color: var(--color-metal)">CBAM</span>
+<span class="stat-label">Важливий регуляторний нюанс</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-metal)">
+<span class="stat-number" style="color: var(--color-metal)">B2B</span>
+<span class="stat-label">Основний канал збуту</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-metal)">
+<h3 class="card-title" style="color: var(--color-metal)">💡 Де металовиробник бере маржу в ЄС</h3>
+<p>Метал у ЄС — це не тільки важка промисловість. Дуже добре заходять проєктні B2B-рішення, металеві меблі та декор, комплектуючі для виробництв, а також кастомні вироби під забудовників, архітекторів і бренди. Тут виграють ті, хто вміє говорити мовою креслень, допусків, специфікацій та термінів, а не лише мовою «ми можемо все».</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>Contract Manufacturing</h4><p>Працює для цехів зі стабільним обладнанням, які можуть тримати якість, документацію та дедлайни.</p></div>
+<div class="expertise-card"><h4>Architectural Metal</h4><p>Огородження, фасадні елементи, інтер'єрний метал, lighting frames — хороший сегмент для виробників з сильним портфоліо.</p></div>
+<div class="expertise-card"><h4>Component Supply</h4><p>Комплектуючі дають повторюваність замовлень, якщо правильно вибрати галузь і вбудуватись у ланцюг постачання.</p></div>
+</div>
+</div>
+
+<div class="niche-grid">
+<div class="niche-card" style="border-left: 3px solid var(--color-metal)">
+<h4>🎨 Художній метал</h4>
+<p>Ковані вироби, лазерне різання, арт-декор. Premium B2C + архітектори та дизайнери.</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-metal)">
+<h4>🪑 Меблевий метал</h4>
+<p>Каркаси, ніжки, фурнітура для меблевих фабрик ЄС. B2B субпостачання.</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-metal)">
+<h4>⚙️ Custom CNC/Лазер</h4>
+<p>Точні деталі для виробничих компаній ЄС. Highest value B2B.</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-metal)">
+<h4>🏗️ Металоконструкції</h4>
+<p>EN 1090 сертифіковані конструкції для будівництва. Будівельні компанії ЄС.</p>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--color-metal)">
+<h3 class="card-title" style="color: var(--color-metal)">🔴 Ключові Вимоги ЄС для Металу</h3>
+<div class="regulation-item">
+<p><span class="reg-badge blue">CBAM</span><strong> Важливий нюанс!</strong> Carbon Border Adjustment Mechanism (повна сила з 2026): стосується <em>сирої сталі/алюмінію/чавуну</em>. Готові вироби з металу здебільшого НЕ під CBAM — але ПОТРІБНО перевіряти конкретний HS-код! Україна має exemption від steel safeguard measures (рішення ЄС березень 2025).</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge red">EN 1090</span><strong> Металоконструкції:</strong> Обов'язкова заводська сертифікація EXC1-EXC4 для несучих металоконструкцій. Потрібен Notified Body. Без сертифіката — заборона продажу будівельним компаніям.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge blue">CE Marking</span><strong> Обладнання:</strong> Для тиск-обладнання (PED), газових пристроїв, машинобудування (Machinery Directive) — CE ОБОВ'ЯЗКОВО.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge orange">REACH</span><strong> Покриття та фарби:</strong> Хром VI (заборонений у покриттях — замінити на Chrome III або органічні покриття). Кадмій у фарбах — заборонено. Свинцевий припій — обмежений.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge green">GPSR</span> Якщо готовий виріб продається споживачам — стандартні вимоги GPSR (Responsible Person, документація).</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge yellow">CPR</span><strong> Construction Products Regulation:</strong> Для будівельних металовиробів (вікна, двері, перила, балкони).</p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-metal)">🗺️ 5-Кроковий Roadmap Металовиробника</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-metal); color: var(--color-metal)">1</div>
+<div class="step-content">
+<div class="step-title">HS-КОД + CBAM АУДИТ</div>
+<div class="step-desc">Точно визначити HS-код (7213-7326 range). Перевірити CBAM applicability. Консультація з митним брокером. Розуміння tariff rate та документів.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-metal); color: var(--color-metal)">2</div>
+<div class="step-content">
+<div class="step-title">СЕРТИФІКАЦІЯ (якщо потрібна)</div>
+<div class="step-desc">EN 1090 для конструкцій (через Notified Body). CE для обладнання. Перевірка REACH compliance для покриттів. Лабораторні тести.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-metal); color: var(--color-metal)">3</div>
+<div class="step-content">
+<div class="step-title">B2B СТРАТЕГІЯ</div>
+<div class="step-desc">LinkedIn outreach до procurement managers меблевих фабрик, будівельних компаній. Тендерні платформи ЄС. Каталог з точними специфікаціями (EU buyers вимагають specs!).</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-metal); color: var(--color-metal)">4</div>
+<div class="step-content">
+<div class="step-title">DIGITAL ПРИСУТНІСТЬ</div>
+<div class="step-desc">Сайт+Shopify для B2C художнього металу. Made-in-Ukraine позиціонування. Якісні фото виробів. Instagram/Pinterest для дизайн-аудиторії.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-metal); color: var(--color-metal)">5</div>
+<div class="step-content">
+<div class="step-title">ПАРТНЕРСТВА + ВИСТАВКИ</div>
+<div class="step-desc">Агенти та дистрибьютори в ЄС. Blechexpo Stuttgart (листопад), EuroBLECH Hannover. Trade missions через Enterprise Europe Network.</div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-metal)">✅ Чекліст Металовиробника</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Визначити точний HS-код та перевірити CBAM applicability</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Перевірити чи потрібна EN 1090 сертифікація</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Замінити Chrome VI покриття на EU-compliant альтернативи</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Підготувати технічні специфікації (EN/DE) для B2B клієнтів</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Відкрити EUR рахунок та знайти митного брокера</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Зібрати портфоліо проектів з фото та специфікаціями</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Зареєструватися на LinkedIn та оптимізувати company page</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-metal)"></div><div class="checklist-text">Дослідити EU B2B платформи (Europages, Kompass)</div></div>
+</div>
+</div>
+<div class="mistakes-box">
+<div class="mistakes-title">❌ Топ помилок металовиробників</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span>Думати що CBAM стосується готових виробів — часто ні, але треба перевіряти.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span>Продавати металоконструкції без EN 1090 сертифікату — заборона + штрафи.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span>Використовувати Chrome VI покриття — заборонено в ЄС, конфіскація партії.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span>Надсилати B2B пропозицію без English technical specs — відразу відмова.</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-metal)">
+<h3 style="color: var(--color-metal)">Металевий експорт — розберемо стратегію?</h3>
+<p>Пройдемося по документації, цільових сегментах, B2B-воронці та тому, як презентувати ваше виробництво європейському клієнту.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-metal); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 5: ELECTRONICS -->
+<section class="content-section" id="electronics">
+<div class="section-header">
+<h2 style="color: var(--color-electronics)">📱 Електроніка та IT-сервіси</h2>
+<p>Дві різні дорожні карти — одна ціль: стабільний EUR дохід. Hardware потребує CE+RoHS+WEEE. IT — GDPR+VAT OSS.</p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-electronics)">
+<span class="stat-number" style="color: var(--color-electronics)">CE</span>
+<span class="stat-label">100% електроніки потребує маркування</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-electronics)">
+<span class="stat-number" style="color: var(--color-electronics)">10</span>
+<span class="stat-label">Заборонених речовин за RoHS</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-electronics)">
+<span class="stat-number" style="color: var(--color-electronics)">27+</span>
+<span class="stat-label">WEEE реєстрів (по 1 на країну)</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-electronics)">
+<span class="stat-number" style="color: var(--color-electronics)">GDPR</span>
+<span class="stat-label">Обов'язково для IT-сервісів</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-electronics)">
+<h3 class="card-title" style="color: var(--color-electronics)">💡 Як Tech-продукту заходити в ЄС без зливу бюджету</h3>
+<p>У tech-сегменті перемагає не тільки інновація, а й здатність пройти compliance, чітко пояснити value proposition і швидко довести продукт до першого пілота. Для hardware важлива технічна документація та сертифікація. Для software та embedded-рішень — зрозумілий use case, GDPR-логіка, англомовна презентація та сильний B2B sales-процес.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>Hardware Pilot</h4><p>Спочатку 1 країна, 1 сегмент, 1 пілот. Так дешевше перевіряється попит і простіше зібрати фідбек для доопрацювання.</p></div>
+<div class="expertise-card"><h4>ODM / White Label</h4><p>Для виробників електроніки це часто найшвидший шлях до revenue, якщо є виробнича база і здатність адаптувати продукт.</p></div>
+<div class="expertise-card"><h4>Embedded / IT Services</h4><p>Сильніше продаються вузькі, зрозумілі кейси: automation, smart systems, industrial tech, B2B SaaS-підтримка hardware.</p></div>
+</div>
+</div>
+
+<div class="card" style="border-left: 4px solid var(--color-electronics)">
+<h3 class="card-title" style="color: var(--color-electronics)">⚡ A) HARDWARE — Електронні Товари</h3>
+<div class="regulation-item">
+<p><span class="reg-badge red">CE Mark</span><strong> ОБОВ'ЯЗКОВО для 100% електроніки:</strong> Declaration of Conformity. Для більшості — self-declaration (із технічною документацією). Для медичних пристроїв, PPE — Notified Body.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge orange">RoHS</span><strong> 10 заборонених речовин:</strong> Pb (свинець), Hg (ртуть), Cd (кадмій), Cr VI, PBB, PBDE, DEHP, BBP, DBP, DIBP. Декларація від постачальника компонентів + хімічний аналіз.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge yellow">WEEE</span><strong> Реєстрація в КОЖНІЙ країні ЄС:</strong> Виробник реєструється у national WEEE register. Фінансує схему утилізації. Ресурс: ewrn.org (European WEEE Registers Network). Маркування: символ "crossed-out wheelie bin".</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge blue">RED</span><strong> Radio Equipment Directive:</strong> WiFi, Bluetooth, ZigBee, 4G/5G модулі → обов'язкова сертифікація. Тест у Notified Body або accredited lab.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge green">EMC + LVD</span> Електромагнітна сумісність та Low Voltage безпека — стандартні вимоги для побутових пристроїв.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge blue">Battery Reg</span><strong> EU 2023/1542:</strong> Нова регуляція акумуляторів. Маркування, recycled content, Digital Battery Passport з 2027. Реєстрація як Producer of Batteries.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge orange">DPP</span><strong> Digital Product Passport (з 2027):</strong> Цифровий паспорт виробу з даними про склад, ремонтопридатність, переробку. Поступово впроваджується.</p>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid #a78bfa">
+<h3 class="card-title" style="color: #a78bfa">💻 B) IT-СЕРВІСИ та Digital Products</h3>
+<div class="hero-quote" style="border-left-color: #a78bfa; margin-bottom: 20px;">IT-послуги з України до ЄС — найпростіший шлях масштабування. Фізична присутність в ЄС не потрібна.</div>
+<div class="regulation-item">
+<p><span class="reg-badge red">GDPR</span><strong> АБСОЛЮТНИЙ MUST:</strong> Обробка даних EU резидентів = GDPR незалежно від вашого місця. Privacy Policy, Cookie Policy, DPA (Data Processing Agreement) з клієнтами.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge yellow">VAT OSS</span><strong> Продаєте B2C &gt; €10,000?</strong> Реєстрація на VAT One-Stop Shop. Сплата ПДВ країни споживача через один портал ЄС.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge blue">Services Directive</span> 2006/123/EC спрощує надання послуг через кордон ЄС. Points of Single Contact для онлайн-реєстрації.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge orange">DSA</span> Digital Services Act — для онлайн-платформ та маркетплейсів: прозорість, видалення нелегального контенту.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge green">EU AI Act</span> Якщо AI-powered продукт: нові регуляції з 2024-2026 залежно від категорії ризику (низький/середній/високий).</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge blue">EUIPO TM</span> Зареєструйте торгову марку в ЄС через EUIPO. Від €850 — захист у всіх 27 країнах.</p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-electronics)">🗺️ 5-Кроковий Roadmap (Hardware)</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-electronics); color: var(--color-electronics)">1</div>
+<div class="step-content">
+<div class="step-title">COMPLIANCE АУДИТ</div>
+<div class="step-desc">Визначити всі застосовні директиви (CE, RoHS, RED, WEEE, EMC). Замовити тести у акредитованій лабораторії (SGS, TÜV, Bureau Veritas).</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-electronics); color: var(--color-electronics)">2</div>
+<div class="step-content">
+<div class="step-title">ДОКУМЕНТАЦІЯ</div>
+<div class="step-desc">EU Declaration of Conformity. Technical File (10 років зберігати). EU Responsible Person. Маркування СЕ + WEEE символ.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-electronics); color: var(--color-electronics)">3</div>
+<div class="step-content">
+<div class="step-title">WEEE РЕЄСТРАЦІЯ</div>
+<div class="step-desc">Реєстрація у WEEE registers цільових країн. Зазвичай онлайн, коштує €100-500/рік per country. Приєднатися до колективної compliance scheme.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-electronics); color: var(--color-electronics)">4</div>
+<div class="step-content">
+<div class="step-title">КАНАЛИ ЗБУТУ</div>
+<div class="step-desc">Amazon EU (FBA), Shopify, B2B дистрибьютори. EU tech retailers (Saturn/MediaMarkt для масового ринку). Kickstarter/Indiegogo для нових продуктів.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-electronics); color: var(--color-electronics)">5</div>
+<div class="step-content">
+<div class="step-title">МАСШТАБУВАННЯ</div>
+<div class="step-desc">EU tech investor radar. Виставки CES, IFA Berlin. B2B partnership з EU OEM. Expansion до US (FCC замість CE).</div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-electronics)">✅ Чекліст (Hardware)</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Визначити всі CE директиви для вашого продукту</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Провести RoHS тести у лабораторії (SGS/TÜV/Bureau Veritas)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Підготувати EU Declaration of Conformity</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Призначити EU Responsible Person</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Зареєструватися у WEEE registers цільових країн</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Якщо WiFi/BT — пройти RED сертифікацію</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Додати CE + WEEE маркування на продукт та упаковку</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Підготувати технічну документацію (зберігати 10 років)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-electronics)"></div><div class="checklist-text">Зареєструватись для Battery compliance (якщо є акумулятор)</div></div>
+</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-electronics)">
+<h3 style="color: var(--color-electronics)">Масштабуємо Tech-продукт або IT-сервіс?</h3>
+<p>Допоможу скласти маршрут від compliance до пілотних продажів: що тестувати, як заходити і що підготувати, щоб не втрачати час на переробки.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-electronics); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 6: JEWELRY -->
+<section class="content-section" id="jewelry">
+<div class="section-header">
+<h2 style="color: var(--color-jewelry)">💎 Ювелірні Прикраси — Найвища Маржа, Найскладніші Правила</h2>
+<p>Ukrainian handmade jewelry — нерозкрита ніша в ЄС. Той хто вийде правильно — займе її надовго.</p>
+</div>
+<div class="stats-grid">
+<div class="stat-box" style="border-color: var(--color-jewelry)">
+<span class="stat-number" style="color: var(--color-jewelry)">€18+ млрд</span>
+<span class="stat-label">Ринок ювелірки ЄС</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-jewelry)">
+<span class="stat-number" style="color: var(--color-jewelry)">3-10x</span>
+<span class="stat-label">Маржинальність відносно собівартості</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-jewelry)">
+<span class="stat-number" style="color: var(--color-jewelry)">25%</span>
+<span class="stat-label">Імпортних прикрас НЕ відповідає REACH</span>
+</div>
+<div class="stat-box" style="border-color: var(--color-jewelry)">
+<span class="stat-number" style="color: var(--color-jewelry)">≠ єдині</span>
+<span class="stat-label">Правила Hallmarking в кожній країні ЄС</span>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--color-jewelry)">
+<h3 class="card-title" style="color: var(--color-jewelry)">💡 На чому ювелірка росте в ЄС</h3>
+<p>У ювелірці купують не лише метал і камінь — купують ідею, статус, сенс подарунка, story та довіру до бренду. Саме тому тут особливо добре працюють вузькі колекції, персоналізація, етнічний код, strong visual identity і правильна країна старту. Якщо упаковка, контент, проби та compliance зібрані грамотно, український бренд може виглядати для ЄС не «ще одним новачком», а boutique label з сильним характером.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>Collections</h4><p>Короткі колекції по 8–20 SKU легше тестувати, просувати та допрацьовувати на основі попиту.</p></div>
+<div class="expertise-card"><h4>Personalization</h4><p>Імена, символи, engraving, gift stories — це підвищує середній чек і LTV клієнта.</p></div>
+<div class="expertise-card"><h4>Boutique Wholesale</h4><p>Бутики купують не масовість, а добре оформлений бренд, чітку маржу і стабільний сервіс.</p></div>
+</div>
+</div>
+
+<div class="mistakes-box" style="border-color: var(--color-jewelry); background: rgba(251,191,36,0.05)">
+<div class="mistakes-title" style="color: var(--color-jewelry)">⚠️ Слово від Максима</div>
+<p style="font-style: italic; color: var(--text);">"Ювелірка — найбільш регульована ніша після медвиробів. Помилка тут коштує конфіскації всієї партії. Але саме тут — найвища маржинальність та найменша конкуренція серед українських виробників. Правильна підготовка = золота можливість."</p>
+</div>
+<div class="niche-grid" style="margin-top: 30px;">
+<div class="niche-card" style="border-left: 3px solid var(--color-jewelry)">
+<h4>💍 Fine Jewelry (Au/Ag 925)</h4>
+<p>Artisan positioning, unique Ukrainian design. Etsy + Shopify + boutiques. €80-2000+</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-jewelry)">
+<h4>🌻 Ethnic/Folkloric</h4>
+<p>Ukrainian motifs, vyshyvanka patterns. Strong story + premium. Instagram-ready products.</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-jewelry)">
+<h4>✨ Semi-Fine Silver</h4>
+<p>Sterling silver + stones. Масовий сегмент. Висока ротація. Etsy top category.</p>
+</div>
+<div class="niche-card" style="border-left: 3px solid var(--color-jewelry)">
+<h4>💌 Custom/Персоналізоване</h4>
+<p>Engagement rings, name necklaces. Premium + repeat customers. Highest LTV.</p>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--color-jewelry)">
+<h3 class="card-title" style="color: var(--color-jewelry)">🔴 Ключові Вимоги ЄС — НАЙСКЛАДНІШИЙ БЛОК</h3>
+<div class="regulation-item" style="background: rgba(218,54,51,0.05); padding: 15px; border-radius: 8px; border-bottom: none; margin-bottom: 20px;">
+<p style="font-weight: 700; color: #ff7b72; margin-bottom: 12px;">REACH Annex XVII — TРИ критичні обмеження:</p>
+<p><span class="reg-badge red">Entry 27 — НІКЕЛЬ</span> Вироби з прямим контактом зі шкірою: вміст нікелю ≤0.05% та швидкість вивільнення &lt;0.5 мкг/см²/тиждень (EN 1811 test). Пірсинг: &lt;0.2 мкг/см²/тиждень. <strong>Нікель — причина №1 затримань ювелірки на митниці!</strong></p>
+<br/>
+<p><span class="reg-badge red">Entry 23 — КАДМІЙ</span> Практично повна заборона у прикрасах (&lt;0.01% ваги = 100 ppm). Тест: ICP-OES або XRF screening. Де шукати: дешеві жовті сплави.</p>
+<br/>
+<p><span class="reg-badge red">Entry 63 — СВИНЕЦЬ</span> &lt;0.05% ваги у прикрасах. Де шукати: застарілі припої, прикраси кустарного виробництва. Тест: ICP або XRF.</p>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge orange">GPSR</span><strong> EU Responsible Person:</strong> Declaration of Conformity, технічна документація. Маркування: матеріал, карат/проба, маса.</p>
+</div>
+<div class="regulation-item" style="background: rgba(251,191,36,0.05); padding: 15px; border-radius: 8px; border-bottom: none; margin-bottom: 15px;">
+<p style="color: var(--color-jewelry); font-weight: 700; margin-bottom: 10px;">⚠️ HALLMARKING — НЕ гармонізоване в ЄС!</p>
+<p>Кожна країна має свої правила. Стратегія:</p>
+<ul style="padding-left: 20px; font-size: 0.9rem; margin-top: 10px;">
+<li><strong>Нідерланди, Бельгія, Австрія:</strong> відносно відкриті до іноземних клейм. Рекомендований перший ринок.</li>
+<li><strong>Vienna Convention (22 країни):</strong> взаємне визнання пробірних клейм. Перевірте статус для України.</li>
+<li><strong>Франція:</strong> poinçon system, потребує французького клеймування.</li>
+<li><strong>UK (після Brexit):</strong> окрема система, не визнає EU hallmarks.</li>
+</ul>
+</div>
+<div class="regulation-item">
+<p><span class="reg-badge yellow">Logistics</span><strong> Спеціалізована логістика:</strong> Для партій &gt;€1,000 — Malca-Amit, Brinks, Loomis. Страхування ОБОВ'ЯЗКОВЕ. Митна декларація за ринковою вартістю (не собівартістю металу!).</p>
+</div>
+</div>
+<h3 style="margin-top: 40px; color: var(--color-jewelry)">🗺️ 5-Кроковий Roadmap Ювеліра</h3>
+<div class="roadmap">
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-jewelry); color: var(--color-jewelry)">1</div>
+<div class="step-content">
+<div class="step-title">LABORATORY TESTING (Тижні 1-4)</div>
+<div class="step-desc">Відправити зразки до SGS, Bureau Veritas, Eurofins. Тести: нікель (EN 1811), кадмій (ICP), свинець (ICP). Отримати Certificate of Analysis — це ваш захисний щит на митниці.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-jewelry); color: var(--color-jewelry)">2</div>
+<div class="step-content">
+<div class="step-title">COUNTRY SELECTION (Місяць 2)</div>
+<div class="step-desc">Обрати 1 цільову країну. Рекомендація: Нідерланди або Австрія (hallmark-friendly). Вивчити конкретні hallmarking requirements обраної країни. НЕ намагайтесь відразу в усьому ЄС!</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-jewelry); color: var(--color-jewelry)">3</div>
+<div class="step-content">
+<div class="step-title">BRAND + STORY (Місяці 2-3)</div>
+<div class="step-desc">"Ukrainian Fine Jewelry" — це позиціонування. Кожен виріб зі своєю story. Professional photography. Shopify store + Etsy shop з описами EN/NL.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-jewelry); color: var(--color-jewelry)">4</div>
+<div class="step-content">
+<div class="step-title">EU PRESENCE (Місяці 3-4)</div>
+<div class="step-desc">EU Responsible Person. Secure EU fulfillment (безпечне зберігання). Hallmarking цільової країни якщо потрібно. Перші продажі — тестуємо ринок.</div>
+</div>
+</div>
+<div class="roadmap-step">
+<div class="step-marker" style="border-color: var(--color-jewelry); color: var(--color-jewelry)">5</div>
+<div class="step-content">
+<div class="step-title">МАСШТАБУВАННЯ</div>
+<div class="step-desc">Inhorgenta Munich (B2B виставка). Wholesale для EU boutiques. EU jewelry influencer collaborations. Розширення в 3-5 країн ЄС.</div>
+</div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title" style="color: var(--color-jewelry)">✅ Чекліст Ювеліра (12 пунктів)</h3>
+<div class="checklist-box">
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Замовити REACH тести (нікель EN 1811, кадмій, свинець) в акредитованій лабораторії</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Отримати Certificate of Analysis для кожного типу сплаву</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Вивчити hallmarking вимоги для КОНКРЕТНОЇ цільової країни</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Призначити EU Responsible Person</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Підготувати Declaration of Conformity (GPSR)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Правильне митне декларування (ринкова вартість, правильний HS-код 7113-7117)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Оформити страхування вантажу</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Знайти спеціалізованого ювелірного перевізника (Malca-Amit/Brinks)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Відкрити Etsy shop з повними EN-описами матеріалів та проби</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Professional jewelry photography (white background + lifestyle)</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Розробити brand story "Ukrainian Fine Jewelry"</div></div>
+<div class="checklist-item" onclick="toggleCheck(this)"><div class="custom-checkbox" style="border-color: var(--color-jewelry)"></div><div class="checklist-text">Зареєструватись для VAT у цільовій країні або VAT OSS</div></div>
+</div>
+</div>
+<div class="mistakes-box">
+<div class="mistakes-title">❌ Топ-5 Помилок Ювелірів при Виході на ЄС</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span><strong>Не тестувати на нікель</strong> — 1 з 4 імпортних прикрас НЕ відповідає. Затримка партії + штраф + репутаційні збитки.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span><strong>Вважати що EU має єдині hallmarking правила</strong> — правила різні в кожній країні. Перевіряти конкретну країну.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span><strong>Митна декларація за ціною металу (а не ринковою вартістю)</strong> — занижування вартості = проблеми з митницею.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span><strong>Використовувати звичайну логістику</strong> — ювелірка &gt; €1,000 потребує спеціалізованих перевізників та страхування.</div>
+<div class="mistake-item"><span class="mistake-icon">✗</span><strong>Намагатись одразу вийти в усі 27 країн ЄС</strong> — почніть з 1-2 ринків, де hallmarking найбільш зрозумілий.</div>
+</div>
+<div class="cta-card" style="border-color: var(--color-jewelry)">
+<h3 style="color: var(--color-jewelry)">Обговоримо стратегію для ювелірного бренду?</h3>
+<p>Розкладемо по полицях: країна старту, hallmarking, контент, упаковка бренду і канал, де ваша колекція матиме найбільший шанс на продаж.</p>
+<p class="soft-note">Оберіть зручний канал зв'язку — можна одразу написати в Telegram або Instagram.</p>
+<div class="dual-cta">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Обговорити старт у Telegram</a>
+<a class="btn-cta" href="https://instagram.com/maksym.scale" style="background-color: var(--color-jewelry); color: #0d1117;" target="_blank">📸 Написати в Instagram</a>
+</div>
+</div>
+</section>
+<!-- SECTION 7: HOW I HELP -->
+<section class="content-section" id="help">
+<div class="section-header">
+<h2 style="color: var(--primary)">🚀 Я — ваш Export Growth Partner</h2>
+<p>Я не продаю «просто маркетинг». Я допомагаю виробнику перетворити сильний продукт і виробничу базу на зрозумілу експортну систему: позиціонування, вибір ринку, compliance, комерційну упаковку, канали продажу та перші реальні переговори.</p>
+</div>
+<div class="hero-quote">
+        «Сильне виробництво саме по собі ще не створює продажі в ЄС. Продажі з'являються тоді, коли продукт правильно упакований для ринку, а стратегія підкріплена цифрами, логікою і дисципліною виконання». — Maksym Scale
+      </div>
+<div class="comparison-grid">
+<div class="comparison-col left">
+<div class="comparison-header">❌ Звичайний підрядник</div>
+<div class="comparison-item"><span class="comparison-icon">📊</span>Фокусується на окремому інструменті: реклама, контент або «ліди»</div>
+<div class="comparison-item"><span class="comparison-icon">🧩</span>Не бачить повну картину: продукт, маржа, логістика, регуляторка</div>
+<div class="comparison-item"><span class="comparison-icon">📋</span>Рідко розуміє специфіку виробника та темп цеху</div>
+<div class="comparison-item"><span class="comparison-icon">💸</span>Працює на проміжні метрики, а не на EUR cashflow</div>
+<div class="comparison-item"><span class="comparison-icon">😐</span>Після передачі ліда відповідальність закінчується</div>
+</div>
+<div class="comparison-col right">
+<div class="comparison-header" style="color: var(--primary)">✅ Export Growth Partner</div>
+<div class="comparison-item"><span class="comparison-icon">💶</span>Будує шлях до валютного доходу, а не до красивого звіту</div>
+<div class="comparison-item"><span class="comparison-icon">🧠</span>Дивиться одночасно на нішу, упаковку, продажі, unit-економіку і ризики</div>
+<div class="comparison-item"><span class="comparison-icon">🏭</span>Мислить категоріями виробництва: серійність, контроль якості, дедлайни, MOQ</div>
+<div class="comparison-item"><span class="comparison-icon">🇪🇺</span>Орієнтується в GPSR, REACH, CE, EUDR, CBAM, EPR та логіці входу на ринки ЄС</div>
+<div class="comparison-item"><span class="comparison-icon">🤝</span>Працює як партнер, який допомагає дійти до реального запуску</div>
+</div>
+</div>
+<div class="insight-card" style="border-left: 4px solid var(--primary)">
+<h3 class="card-title" style="color: var(--primary)">Що я реально допомагаю зробити виробнику</h3>
+<p>Моя роль — не «додати трохи маркетингу», а зібрати сильну експортну картину в одне ціле. Я допомагаю визначити, з яким продуктом заходити, на який ринок виходити першим, як сформулювати оффер для європейського покупця, які регуляторні ризики закрити до старту і як не спалити бюджет на хаотичні тести.</p>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>1. Діагностика готовності</h4><p>Оцінюємо продукт, виробничу спроможність, команду, документи, ціну, упаковку та здатність реально виконати замовлення.</p></div>
+<div class="expertise-card"><h4>2. Вибір правильної ніші</h4><p>Не «йдемо всюди», а шукаємо нішу, де ваш продукт виграє: private label, boutique retail, B2B, HoReCa, D2C або contract manufacturing.</p></div>
+<div class="expertise-card"><h4>3. Комерційна упаковка</h4><p>Підсилюємо позиціонування, аргументи цінності, комерційну пропозицію, візуальну подачу та логіку ціноутворення для ЄС.</p></div>
+<div class="expertise-card"><h4>4. Система старту</h4><p>Будуємо практичний маршрут: що готувати, кого шукати, через який канал тестувати попит і як отримати перші валідні сигнали ринку.</p></div>
+</div>
+</div>
+<div class="card">
+<h3 class="card-title">🧩 Типові ситуації, з якими до мене приходять виробники</h3>
+<div class="niche-grid">
+<div class="niche-card"><h4>Є сильний продукт, але немає системного виходу в ЄС</h4><p>Підприємство вже виробляє якісно, але не розуміє, з якої країни, каналу і позиціонування почати, щоб не розпорошитись.</p></div>
+<div class="niche-card"><h4>Є інтерес від клієнтів, але угоди не закриваються</h4><p>Проблема часто не в попиті, а в тому, що оффер, прайс, аргументи цінності або подача не адаптовані під логіку європейського байєра.</p></div>
+<div class="niche-card"><h4>Є виробнича база, але бренд виглядає слабше, ніж продукт</h4><p>Тоді потрібне не «більше постів», а сильніше позиціонування, краща структура пропозиції та візуальна упаковка під ринок.</p></div>
+<div class="niche-card"><h4>Є страх compliance та регуляторки</h4><p>Коли власник не розуміє, що обов'язково, а що другорядно, він або гальмує запуск, або навпаки ризикує партією. Тут потрібен порядок.</p></div>
+</div>
+</div>
+<div class="card" style="border-left: 4px solid var(--primary)">
+<h3 class="card-title" style="color: var(--primary)">📌 Чим я цінний саме для виробника</h3>
+<p>Я дивлюся на бізнес не очима абстрактного маркетолога, а очима людини, яка розуміє: у вас є цех, собівартість, команда, завантаження, брак, матеріали, строки та відповідальність перед замовником. Саме тому стратегія не відірвана від реальності. Вона має спиратися на вашу фактичну потужність, на вашу маржу і на той сегмент, де ви можете дати сильний результат, а не просто «виглядати красиво в інтернеті».</p>
+<p>Мені важливо, щоб після читання вашої пропозиції або після першого контакту європейський покупець відчув: перед ним не випадковий постачальник, а зрілий виробник, який розуміє свою цінність, знає правила гри і може дати стабільний результат.</p>
+</div>
+<h3 style="margin-bottom: 25px; text-align: center;">Чому мене обирають</h3>
+<div class="expertise-grid">
+<div class="expertise-card"><h4>🏭 Розумію виробничу реальність</h4><p>Мислю категоріями потужності, SKU, повторюваності, контролю якості, а не лише рекламних кабінетів і креативів.</p></div>
+<div class="expertise-card"><h4>💶 Дивлюся на гроші, а не на vanity metrics</h4><p>Мене цікавить не трафік сам по собі, а те, чи веде ваша система до прибутку, повторних замовлень та здорової unit-економіки.</p></div>
+<div class="expertise-card"><h4>🇪🇺 Орієнтуюся в логіці ЄС</h4><p>Розумію, чому продукт зупиняється на кордоні, чому баєр не відповідає, чому добрий товар не продається без правильної упаковки.</p></div>
+<div class="expertise-card"><h4>🧠 Поєдную стратегію та execution</h4><p>Не обмежуюсь красивими порадами. Допомагаю перевести їх у зрозумілий план дій: що робити першим, другим і чого не робити взагалі.</p></div>
+<div class="expertise-card"><h4>🤝 Працюю як партнер</h4><p>Мені важливо не просто дати рекомендації, а допомогти виробнику дійти до стану, коли він впевнено рухається на ринок і не губиться в деталях.</p></div>
+<div class="expertise-card"><h4>📈 Підсилюю сприйняття бренду</h4><p>Допомагаю зробити так, щоб ваш бізнес виглядав сильнішим, дорожчим і зрозумілішим для клієнта з ЄС уже з перших точок контакту.</p></div>
+</div>
+<div class="card">
+<h3 class="card-title">🛠 Як зазвичай виглядає робота зі мною</h3>
+<div class="roadmap">
+<div class="roadmap-step"><div class="step-marker" style="border-color: var(--primary); color: var(--primary)">1</div><div class="step-content"><div class="step-title">ДІАГНОСТИКА</div><div class="step-desc">Розбираємося, де ви зараз: продукт, ринок, виробництво, документи, ціна, комунікація, сильні та слабкі місця.</div></div></div>
+<div class="roadmap-step"><div class="step-marker" style="border-color: var(--primary); color: var(--primary)">2</div><div class="step-content"><div class="step-title">ФОКУС</div><div class="step-desc">Визначаємо, з яким продуктом, у яку країну та через який канал заходити першими, щоб отримати найкращий шанс на результат.</div></div></div>
+<div class="roadmap-step"><div class="step-marker" style="border-color: var(--primary); color: var(--primary)">3</div><div class="step-content"><div class="step-title">УПАКОВКА</div><div class="step-desc">Допрацьовуємо позиціонування, ключові повідомлення, презентацію, комерційну логіку, контент, ціну та аргументи для баєра.</div></div></div>
+<div class="roadmap-step"><div class="step-marker" style="border-color: var(--primary); color: var(--primary)">4</div><div class="step-content"><div class="step-title">СТАРТ І МАСШТАБУВАННЯ</div><div class="step-desc">Готуємося до перших контактів, тестуємо ринок, дивимося на фідбек і підсилюємо те, що дає реальні сигнали попиту.</div></div></div>
+</div>
+</div>
+<div class="card" style="margin-top: 40px; background: linear-gradient(45deg, rgba(42,171,238,0.12), rgba(188,24,136,0.16)); border-color: transparent; text-align: center;">
+<h3 style="margin-bottom: 10px;">Написати мені напряму</h3>
+<p style="opacity: 0.88; margin-bottom: 16px;">Якщо хочете розібрати саме вашу ситуацію — просто напишіть. Можна коротко: що виробляєте, який продукт хочете вивести, куди плануєте заходити і де зараз основний стоп-фактор.</p>
+<div class="dual-cta" style="justify-content: center;">
+<a class="telegram-btn" href="https://t.me/Mak_sy_ym" target="_blank">✈️ Написати в Telegram</a>
+<a class="instagram-btn" href="https://instagram.com/maksym.scale" style="display: inline-flex; padding: 12px 30px; font-size: 1rem;" target="_blank">📸 @maksym.scale</a>
+</div>
+</div>
+<div style="text-align: center; padding: 40px 0; border-top: 1px solid var(--border); margin-top: 60px;">
+<p style="opacity: 0.5; font-size: 0.85rem;">© 2026 Maksym Scale | Export Growth Partner для українських виробників</p>
+<p style="opacity: 0.4; font-size: 0.8rem; margin-top: 5px;">Цей гайд базується на офіційних джерелах: Eurostat, European Commission, ECHA, EUR-Lex</p>
+</div>
+</section>
+</main>
+<script>
+      function showSection(id, el) {
+        document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+        document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+        const target = document.getElementById(id);
+        if (target) target.classList.add('active');
+        const linkedNav = el || document.querySelector('.nav-item[data-section="' + id + '"]');
+        if (linkedNav) linkedNav.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (window.innerWidth <= 900) {
+          document.getElementById('sidebar').classList.remove('open');
+        }
+      }
+
+      function toggleCheck(el) {
+        el.classList.toggle('checked');
+        const box = el.querySelector('.custom-checkbox');
+        if (el.classList.contains('checked')) {
+          const accent = box.style.borderColor || 'var(--primary)';
+          box.style.backgroundColor = accent;
+          box.style.borderColor = accent;
+        } else {
+          box.style.backgroundColor = '';
+        }
+        updateProgress(el.closest('.checklist-box'));
+      }
+
+      function updateProgress(container) {
+        if (!container) return;
+        const items = container.querySelectorAll('.checklist-item');
+        const checked = container.querySelectorAll('.checklist-item.checked');
+        const progressEl = container.parentElement.querySelector('.progress-fill');
+        if (progressEl) {
+          progressEl.style.width = (checked.length / items.length * 100) + '%';
+        }
+      }
+
+      function toggleSidebar() {
+        document.getElementById('sidebar').classList.toggle('open');
+      }
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          document.getElementById('sidebar').classList.remove('open');
+        }
+      });
+    </script>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+</body></html>
